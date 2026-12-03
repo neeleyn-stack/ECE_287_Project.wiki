@@ -1,1 +1,8 @@
-The version of solitaire we ported to FPGA is originally from the game Shenzhen I/O. It is a 40 card variant of solitaire where all cards are dealt face up into 8 columns of 5 at the start of the game. There are 3 colors, each having 4 face cards, as well as cards numbered 1-9. There's also 1 rose card to round the deck out 
+## Basics
+The version of solitaire we ported to FPGA is originally from the game Shenzhen I/O. It is a 40 card variant of solitaire where all cards are dealt face up into 8 columns of 5 at the start of the game. There are 3 colors, each having 4 face cards, as well as cards numbered 1-9. There's also 1 rose card to round the deck out. After the cards are dealt, the player can stack cards on top of other cards with a different suit and a number equal to its number plus one. Stacks of cards can also be moved, but only if they're valid stacks of cards in descending order with alternating colors. There are 3 slots for holding single cards temporarily, a slot for the rose card, and 3 columns for stacking cards of the same suit from 1 to 9. 
+
+## Face cards
+To clear the face cards from the game, each face card of a specific color needs to be on the top of their column or in one of the hold slots. When all of a color's face cards are on the top of the columns or hold slots, and at least one hold slot is either empty or contains a face card of its color, the player can press a button to remove the cards from the game. When the cards are removed, a hold slot is filled with a face down stack of the face cards, making the slot no longer usable.
+
+## Win Condition
+The player wins the game when all of the main 8 columns are empty and all of the face cards have been put placed face down into the hold slots.
