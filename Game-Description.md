@@ -1,0 +1,1 @@
+The version of solitaire we ported to FPGA is originally from the game Shenzhen I/O. It is a 40 card variant of solitaire where all cards are dealt face up into 8 columns of 5 at the start of the game. There are 3 colors, each having 4 face cards, as well as cards numbered 1-9. There's also 1 rose card to round the deck out 
