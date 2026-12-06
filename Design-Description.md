@@ -15,4 +15,4 @@ This module splits the shuffled deck from shuffle.v into 8 different 90 bit buss
 
 # The Deck and Cards
 ## Card identities
-Each card is assigned a 6 bit value. These values can be found in Reference.txt or here (insert link)
+Each card is assigned a 6 bit value. These values can be found in Reference.txt or [here](https://github.com/neeleyn-stack/ECE_287_Project/wiki/Card-Numbers)
