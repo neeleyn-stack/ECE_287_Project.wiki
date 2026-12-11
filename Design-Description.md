@@ -41,3 +41,12 @@ When the user presses the remove face button and all 4 face cards of a color are
 
 This module functions by making a copy of the current board. If the color's indicator = 1, and the player's input = 1, it then uses the face card mask to find the face cards and remove them from the columns. Once the cards have been successfully removed, a face down card is placed in the leftmost empty hold slot. The module then outputs the updated board.
 
+## vga_cards.v
+
+## user_input.v
+
+## game_switches.v
+
+## Background.v
+
+## vga_test.c
