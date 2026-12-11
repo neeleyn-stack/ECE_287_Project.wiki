@@ -47,7 +47,6 @@ This module functions by making a copy of the current board. If the color's indi
 
 ## game_switches.v
 
-## Background.v
 
 ## vga_test.v
-This module is to test if the vga is working by displaying several multicolored rectangles on it. It is unused unless used as the top level module.
+This module is to test if the vga is working by displaying several multicolored rectangles on it. It is unused unless set as the top level module instead of ECE_287_Project.v. 
