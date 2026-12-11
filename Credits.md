@@ -1,3 +1,6 @@
+# Game Design
+"Shenzhen Solitaire" is a variant of solitaire originally created by Zachtronics as a minigame for the computer engineering video game ["Shenzhen I/O"](https://www.zachtronics.com/shenzhen-io/)
+
 # VGA module
 VGA module outline provided by Dr. Peter Jamieson
 
