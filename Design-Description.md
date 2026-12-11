@@ -49,4 +49,5 @@ This module functions by making a copy of the current board. If the color's indi
 
 ## Background.v
 
-## vga_test.c
+## vga_test.v
+This module is to test if the vga is working by displaying several multicolored rectangles on it. It is unused unless used as the top level module.
