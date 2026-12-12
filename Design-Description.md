@@ -42,13 +42,13 @@ When the user presses the remove face button and all 4 face cards of a color are
 This module functions by making a copy of the current board. If the color's indicator = 1, and the player's input = 1, it then uses the face card mask to find the face cards and remove them from the columns. Once the cards have been successfully removed, a face down card is placed in the leftmost empty hold slot. The module then outputs the updated board.
 
 ## vga_cards.v
-
+This module controls all of the visual output of the game, and it contains two modules, board_draw, card_renderer, and image_rom. The first one, board_draw, generates the background and how many cards are in each column/ slot. This is done in three steps: First, it finds which column the cards are in, which cards are on top of each other, and then what color to use to color it. In addition, it draws where the cursor is on the board with it having higher priority than any card sop that it is drawn on top. Card_renderer fills in the blank cards from board_draw. it draws the ranks in diagonal opposite corners of the card, and suite symbols in the remaining corners. The card art is also drawn in the middle if the card is fully visible. Lastly, image_rom is used to load the .mif files for the background, blank cards, card art, etc. These modules all work together to create the VGA for the game.
 
 ## user_input.v
-
+This module controls all user input and validation. When the movement keys are pressed the module determines where it will move, and if it will wrap back to the starting side. This also includes whether cards can be properly stacked and placed in the correct spots. This is done by through a small finite state machine with the following states: IDLE => SRC => DST => CHECK => APPLY. SRC determines what card(s) are being grabbed, DST loads the information of the cards destination, then CHECK determines if the move is legal. If check fails, nothing happens and the board remains how it was. If it passes then it moves on to APPLY where the board is rebuilt with the new movement. Legality of moves can be found under "Game Description".
 
 ## game_switches.v
-This module is a debouncer for the switches. Each switch has to go through two flip-flops for stability. In addition it sends the output of the switches, which means shuffling/ dealing the deck, and collecting the facer cards.
+This module is a debouncer for the switches. Each switch has to go through two flip-flops for stability. In addition it sends the output of the switches, which includes shuffling/ dealing the deck, and collecting the facer cards. Picking up and placing cards is managed by user_input.v with its own debouncer.
 
 ## vga_test.v
 This module is to test if the vga is working by displaying several multicolored rectangles on it. It is unused unless set as the top level module instead of ECE_287_Project.v. 
