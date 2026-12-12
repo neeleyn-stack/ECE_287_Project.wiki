@@ -43,10 +43,12 @@ This module functions by making a copy of the current board. If the color's indi
 
 ## vga_cards.v
 
+
 ## user_input.v
 
-## game_switches.v
 
+## game_switches.v
+This module is a debouncer for the switches. Each switch has to go through two flip-flops for stability. In addition it sends the output of the switches, which means shuffling/ dealing the deck, and collecting the facer cards.
 
 ## vga_test.v
 This module is to test if the vga is working by displaying several multicolored rectangles on it. It is unused unless set as the top level module instead of ECE_287_Project.v. 
